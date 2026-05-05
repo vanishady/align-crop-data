@@ -1,0 +1,8 @@
+align_videos_by_sound_track.egg-info/
+align_videos_by_soundtrack/
+build/
+dist/
+tests/
+requirements*.txt
+setup.py
+theirREADME.md
