@@ -1,6 +1,6 @@
 # Align and crop data acquired during pianist performance
 
-This repo is based on [align-videos-by-sound](https://github.com/align-videos-by-sound/align-videos-by-sound.git) by @hhsprings and @jeorgen.
+This repo is based on [align-videos-by-sound](https://github.com/align-videos-by-sound/align-videos-by-sound.git) by @hhsprings and @jeorgen.  
 Their package is based on [alignment_by_row_channels.py](https://github.com/allisonnicoledeal/VideoSync/blob/master/alignment_by_row_channels.py) by Allison Deal.
 
 ## Requirements
